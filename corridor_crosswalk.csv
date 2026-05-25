@@ -1,0 +1,24 @@
+corridor,iso3,region,bloc,fx_pair
+Saudi Arabia,SAU,Gulf,Gulf,PHP/SAR
+United Arab Emirates,ARE,Gulf,Gulf,PHP/AED
+Qatar,QAT,Gulf,Gulf,PHP/QAR
+Kuwait,KWT,Gulf,Gulf,PHP/KWD
+Bahrain,BHR,Gulf,Gulf,PHP/BHD
+Oman,OMN,Gulf,Gulf,PHP/OMR
+United States,USA,Americas,Americas,PHP/USD
+Canada,CAN,Americas,Americas,PHP/CAD
+Japan,JPN,Asia-Pacific,Asia,PHP/JPY
+Singapore,SGP,Asia-Pacific,Asia,PHP/SGD
+Hong Kong,HKG,Asia-Pacific,Asia,PHP/HKD
+Taiwan,TWN,Asia-Pacific,Asia,PHP/TWD
+South Korea,KOR,Asia-Pacific,Asia,PHP/KRW
+Australia,AUS,Asia-Pacific,Oceania,PHP/AUD
+Malaysia,MYS,Asia-Pacific,Asia,PHP/MYR
+United Kingdom,GBR,Europe,Europe,PHP/GBP
+Italy,ITA,Europe,Europe,PHP/EUR
+Germany,DEU,Europe,Europe,PHP/EUR
+Spain,ESP,Europe,Europe,PHP/EUR
+Greece,GRC,Europe,Europe,PHP/EUR
+Norway,NOR,Europe,Europe,PHP/NOK
+Switzerland,CHE,Europe,Europe,PHP/CHF
+France,FRA,Europe,Europe,PHP/EUR
